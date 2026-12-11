@@ -11,6 +11,8 @@ environment callable from Python, a PyTorch self-play training pipeline with a
 Hall-of-Fame gauntlet, and a playable Pygame GUI with two pre-trained models
 included (via Git LFS).
 
+![Poddavki GUI: live board with the trained SE-ResNet's best-move arrow, win-chance eval bar and move analysis panel](docs/gui-screenshot.png)
+
 ## Quick start
 
 Prerequisites: CMake + Ninja (or Make), a C++20 compiler, Python 3.10+,
