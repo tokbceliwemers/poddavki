@@ -1,0 +1,934 @@
+{
+  "created_at": "2026-10-31 18:23:29",
+  "current_champion_gen": 10500,
+  "current_champion_path": "models\\poddavki_hall_of_fame_best.pt",
+  "total_evaluations": 238,
+  "reigns": [
+    {
+      "generation": 0,
+      "crowned_at": "2026-10-31 18:23:29",
+      "reason": "Initial foundational seed generation",
+      "checkpoint": "models\\poddavki_hall_of_fame_best.pt"
+    },
+    {
+      "generation": 20,
+      "crowned_at": "2026-10-31 18:24:46",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 0,
+      "minimax_losses": 6,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_0020.pt"
+    },
+    {
+      "generation": 2,
+      "crowned_at": "2026-10-31 18:33:21",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 0.5,
+      "minimax_wins": 0,
+      "minimax_losses": 6,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_0002.pt"
+    },
+    {
+      "generation": 1,
+      "crowned_at": "2026-10-31 21:25:09",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 0.5,
+      "minimax_wins": 0,
+      "minimax_losses": 6,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_0001.pt"
+    },
+    {
+      "generation": 20,
+      "crowned_at": "2026-11-01 04:51:42",
+      "win_rate_vs_prev_champ": 0.55,
+      "win_rate_vs_ancestor": 0.8,
+      "minimax_wins": 0,
+      "minimax_losses": 6,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_0020.pt"
+    },
+    {
+      "generation": 40,
+      "crowned_at": "2026-11-01 04:51:58",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 1,
+      "minimax_losses": 5,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_0040.pt"
+    },
+    {
+      "generation": 60,
+      "crowned_at": "2026-11-01 04:52:15",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 3,
+      "minimax_losses": 3,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_0060.pt"
+    },
+    {
+      "generation": 200,
+      "crowned_at": "2026-11-01 06:09:38",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 2,
+      "minimax_losses": 4,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_0200.pt"
+    },
+    {
+      "generation": 300,
+      "crowned_at": "2026-11-01 06:15:09",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 1,
+      "minimax_losses": 5,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_0300.pt"
+    },
+    {
+      "generation": 400,
+      "crowned_at": "2026-11-01 06:18:32",
+      "win_rate_vs_prev_champ": 0.6,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_0400.pt"
+    },
+    {
+      "generation": 600,
+      "crowned_at": "2026-11-01 06:26:18",
+      "win_rate_vs_prev_champ": 0.85,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_0600.pt"
+    },
+    {
+      "generation": 800,
+      "crowned_at": "2026-11-01 06:46:47",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_0800.pt"
+    },
+    {
+      "generation": 1200,
+      "crowned_at": "2026-11-01 07:04:13",
+      "win_rate_vs_prev_champ": 0.9,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_1200.pt"
+    },
+    {
+      "generation": 1400,
+      "crowned_at": "2026-11-01 07:13:16",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_1400.pt"
+    },
+    {
+      "generation": 1500,
+      "crowned_at": "2026-11-01 07:17:56",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_1500.pt"
+    },
+    {
+      "generation": 1600,
+      "crowned_at": "2026-11-01 07:22:31",
+      "win_rate_vs_prev_champ": 0.8,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_1600.pt"
+    },
+    {
+      "generation": 1700,
+      "crowned_at": "2026-11-01 07:27:12",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_1700.pt"
+    },
+    {
+      "generation": 1800,
+      "crowned_at": "2026-11-01 07:31:51",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_1800.pt"
+    },
+    {
+      "generation": 1900,
+      "crowned_at": "2026-11-01 07:36:25",
+      "win_rate_vs_prev_champ": 0.9,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_1900.pt"
+    },
+    {
+      "generation": 2000,
+      "crowned_at": "2026-11-01 07:41:04",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_2000.pt"
+    },
+    {
+      "generation": 2100,
+      "crowned_at": "2026-11-01 07:45:40",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_2100.pt"
+    },
+    {
+      "generation": 2200,
+      "crowned_at": "2026-11-01 07:50:16",
+      "win_rate_vs_prev_champ": 0.6,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_2200.pt"
+    },
+    {
+      "generation": 2300,
+      "crowned_at": "2026-11-01 07:54:56",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_2300.pt"
+    },
+    {
+      "generation": 2400,
+      "crowned_at": "2026-11-01 07:59:39",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_2400.pt"
+    },
+    {
+      "generation": 2500,
+      "crowned_at": "2026-11-01 08:04:22",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_2500.pt"
+    },
+    {
+      "generation": 2700,
+      "crowned_at": "2026-11-01 08:24:28",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_2700.pt"
+    },
+    {
+      "generation": 2800,
+      "crowned_at": "2026-11-01 08:29:01",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_2800.pt"
+    },
+    {
+      "generation": 2900,
+      "crowned_at": "2026-11-01 08:33:41",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_2900.pt"
+    },
+    {
+      "generation": 3000,
+      "crowned_at": "2026-11-01 08:38:23",
+      "win_rate_vs_prev_champ": 0.65,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_3000.pt"
+    },
+    {
+      "generation": 3100,
+      "crowned_at": "2026-11-01 08:43:04",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 5,
+      "minimax_losses": 1,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_3100.pt"
+    },
+    {
+      "generation": 3300,
+      "crowned_at": "2026-11-01 08:52:36",
+      "win_rate_vs_prev_champ": 0.75,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_3300.pt"
+    },
+    {
+      "generation": 3500,
+      "crowned_at": "2026-11-01 09:02:06",
+      "win_rate_vs_prev_champ": 0.65,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_3500.pt"
+    },
+    {
+      "generation": 3600,
+      "crowned_at": "2026-11-01 09:06:49",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_3600.pt"
+    },
+    {
+      "generation": 3700,
+      "crowned_at": "2026-11-01 09:11:35",
+      "win_rate_vs_prev_champ": 0.9,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 5,
+      "minimax_losses": 1,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_3700.pt"
+    },
+    {
+      "generation": 3900,
+      "crowned_at": "2026-11-01 09:21:09",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_3900.pt"
+    },
+    {
+      "generation": 4000,
+      "crowned_at": "2026-11-01 09:25:54",
+      "win_rate_vs_prev_champ": 0.9,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_4000.pt"
+    },
+    {
+      "generation": 4100,
+      "crowned_at": "2026-11-01 09:30:39",
+      "win_rate_vs_prev_champ": 0.9,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 5,
+      "minimax_losses": 1,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_4100.pt"
+    },
+    {
+      "generation": 4200,
+      "crowned_at": "2026-11-01 09:35:22",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 4,
+      "minimax_losses": 2,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_4200.pt"
+    },
+    {
+      "generation": 4300,
+      "crowned_at": "2026-11-01 09:40:09",
+      "win_rate_vs_prev_champ": 0.6,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_4300.pt"
+    },
+    {
+      "generation": 4400,
+      "crowned_at": "2026-11-01 09:44:54",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 5,
+      "minimax_losses": 1,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_4400.pt"
+    },
+    {
+      "generation": 4500,
+      "crowned_at": "2026-11-01 09:49:38",
+      "win_rate_vs_prev_champ": 0.6,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_4500.pt"
+    },
+    {
+      "generation": 4600,
+      "crowned_at": "2026-11-01 09:54:25",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 5,
+      "minimax_losses": 1,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_4600.pt"
+    },
+    {
+      "generation": 4700,
+      "crowned_at": "2026-11-01 09:59:11",
+      "win_rate_vs_prev_champ": 0.6,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_4700.pt"
+    },
+    {
+      "generation": 4900,
+      "crowned_at": "2026-11-01 10:08:49",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_4900.pt"
+    },
+    {
+      "generation": 5000,
+      "crowned_at": "2026-11-01 10:13:33",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_5000.pt"
+    },
+    {
+      "generation": 5100,
+      "crowned_at": "2026-11-01 10:18:21",
+      "win_rate_vs_prev_champ": 0.95,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_5100.pt"
+    },
+    {
+      "generation": 5200,
+      "crowned_at": "2026-11-01 10:23:10",
+      "win_rate_vs_prev_champ": 0.55,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_5200.pt"
+    },
+    {
+      "generation": 5300,
+      "crowned_at": "2026-11-01 10:27:58",
+      "win_rate_vs_prev_champ": 0.6,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_5300.pt"
+    },
+    {
+      "generation": 5400,
+      "crowned_at": "2026-11-01 10:32:53",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_5400.pt"
+    },
+    {
+      "generation": 5500,
+      "crowned_at": "2026-11-01 10:37:41",
+      "win_rate_vs_prev_champ": 0.9,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_5500.pt"
+    },
+    {
+      "generation": 5600,
+      "crowned_at": "2026-11-01 10:42:26",
+      "win_rate_vs_prev_champ": 0.9,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_5600.pt"
+    },
+    {
+      "generation": 5700,
+      "crowned_at": "2026-11-01 10:47:14",
+      "win_rate_vs_prev_champ": 0.85,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_5700.pt"
+    },
+    {
+      "generation": 5800,
+      "crowned_at": "2026-11-01 10:52:01",
+      "win_rate_vs_prev_champ": 0.6,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_5800.pt"
+    },
+    {
+      "generation": 5900,
+      "crowned_at": "2026-11-01 10:56:49",
+      "win_rate_vs_prev_champ": 0.8,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_5900.pt"
+    },
+    {
+      "generation": 6300,
+      "crowned_at": "2026-11-01 11:16:04",
+      "win_rate_vs_prev_champ": 0.95,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_6300.pt"
+    },
+    {
+      "generation": 6400,
+      "crowned_at": "2026-11-01 11:20:55",
+      "win_rate_vs_prev_champ": 0.6,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_6400.pt"
+    },
+    {
+      "generation": 6500,
+      "crowned_at": "2026-11-01 11:25:48",
+      "win_rate_vs_prev_champ": 0.9,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_6500.pt"
+    },
+    {
+      "generation": 6600,
+      "crowned_at": "2026-11-01 11:30:42",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_6600.pt"
+    },
+    {
+      "generation": 6700,
+      "crowned_at": "2026-11-01 11:35:32",
+      "win_rate_vs_prev_champ": 0.65,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_6700.pt"
+    },
+    {
+      "generation": 6800,
+      "crowned_at": "2026-11-01 11:40:28",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_6800.pt"
+    },
+    {
+      "generation": 6900,
+      "crowned_at": "2026-11-01 11:45:23",
+      "win_rate_vs_prev_champ": 0.85,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_6900.pt"
+    },
+    {
+      "generation": 7000,
+      "crowned_at": "2026-11-01 11:50:18",
+      "win_rate_vs_prev_champ": 0.85,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_7000.pt"
+    },
+    {
+      "generation": 7100,
+      "crowned_at": "2026-11-01 11:55:09",
+      "win_rate_vs_prev_champ": 0.6,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_7100.pt"
+    },
+    {
+      "generation": 7200,
+      "crowned_at": "2026-11-01 12:00:03",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_7200.pt"
+    },
+    {
+      "generation": 7300,
+      "crowned_at": "2026-11-01 12:04:57",
+      "win_rate_vs_prev_champ": 0.8,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_7300.pt"
+    },
+    {
+      "generation": 7400,
+      "crowned_at": "2026-11-01 12:09:51",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_7400.pt"
+    },
+    {
+      "generation": 7500,
+      "crowned_at": "2026-11-01 12:14:48",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_7500.pt"
+    },
+    {
+      "generation": 7600,
+      "crowned_at": "2026-11-01 12:19:43",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_7600.pt"
+    },
+    {
+      "generation": 7700,
+      "crowned_at": "2026-11-01 12:24:37",
+      "win_rate_vs_prev_champ": 0.8,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 5,
+      "minimax_losses": 1,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_7700.pt"
+    },
+    {
+      "generation": 7800,
+      "crowned_at": "2026-11-01 12:29:35",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_7800.pt"
+    },
+    {
+      "generation": 7900,
+      "crowned_at": "2026-11-01 12:34:35",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 4,
+      "minimax_losses": 2,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_7900.pt"
+    },
+    {
+      "generation": 8000,
+      "crowned_at": "2026-11-01 12:39:30",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_8000.pt"
+    },
+    {
+      "generation": 8100,
+      "crowned_at": "2026-11-01 12:44:26",
+      "win_rate_vs_prev_champ": 0.55,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_8100.pt"
+    },
+    {
+      "generation": 8200,
+      "crowned_at": "2026-11-01 12:49:24",
+      "win_rate_vs_prev_champ": 0.6,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_8200.pt"
+    },
+    {
+      "generation": 8500,
+      "crowned_at": "2026-11-01 13:04:28",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_8500.pt"
+    },
+    {
+      "generation": 8600,
+      "crowned_at": "2026-11-01 13:09:27",
+      "win_rate_vs_prev_champ": 0.85,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_8600.pt"
+    },
+    {
+      "generation": 8700,
+      "crowned_at": "2026-11-01 13:14:26",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_8700.pt"
+    },
+    {
+      "generation": 8800,
+      "crowned_at": "2026-11-01 13:19:28",
+      "win_rate_vs_prev_champ": 0.8,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_8800.pt"
+    },
+    {
+      "generation": 8900,
+      "crowned_at": "2026-11-01 13:24:31",
+      "win_rate_vs_prev_champ": 0.8,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_8900.pt"
+    },
+    {
+      "generation": 9000,
+      "crowned_at": "2026-11-01 13:29:32",
+      "win_rate_vs_prev_champ": 0.8,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_9000.pt"
+    },
+    {
+      "generation": 9100,
+      "crowned_at": "2026-11-01 13:34:35",
+      "win_rate_vs_prev_champ": 0.8,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_9100.pt"
+    },
+    {
+      "generation": 9200,
+      "crowned_at": "2026-11-01 13:39:40",
+      "win_rate_vs_prev_champ": 0.8,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_9200.pt"
+    },
+    {
+      "generation": 9300,
+      "crowned_at": "2026-11-01 13:44:47",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_9300.pt"
+    },
+    {
+      "generation": 9400,
+      "crowned_at": "2026-11-01 13:49:50",
+      "win_rate_vs_prev_champ": 1.0,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_9400.pt"
+    },
+    {
+      "generation": 9500,
+      "crowned_at": "2026-11-01 13:55:00",
+      "win_rate_vs_prev_champ": 0.75,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_9500.pt"
+    },
+    {
+      "generation": 9700,
+      "crowned_at": "2026-11-01 14:05:07",
+      "win_rate_vs_prev_champ": 0.8,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_9700.pt"
+    },
+    {
+      "generation": 9800,
+      "crowned_at": "2026-11-01 14:10:18",
+      "win_rate_vs_prev_champ": 0.8,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_9800.pt"
+    },
+    {
+      "generation": 9900,
+      "crowned_at": "2026-11-01 14:15:27",
+      "win_rate_vs_prev_champ": 0.6,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_9900.pt"
+    },
+    {
+      "generation": 10100,
+      "crowned_at": "2026-11-01 14:25:52",
+      "win_rate_vs_prev_champ": 0.7,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_10100.pt"
+    },
+    {
+      "generation": 10200,
+      "crowned_at": "2026-11-01 14:31:08",
+      "win_rate_vs_prev_champ": 0.9,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 4,
+      "minimax_losses": 2,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_10200.pt"
+    },
+    {
+      "generation": 10300,
+      "crowned_at": "2026-11-01 14:36:21",
+      "win_rate_vs_prev_champ": 0.6,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 4,
+      "minimax_losses": 2,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_10300.pt"
+    },
+    {
+      "generation": 10400,
+      "crowned_at": "2026-11-01 14:41:41",
+      "win_rate_vs_prev_champ": 0.8,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_10400.pt"
+    },
+    {
+      "generation": 10500,
+      "crowned_at": "2026-11-01 14:47:04",
+      "win_rate_vs_prev_champ": 0.8,
+      "win_rate_vs_ancestor": 1.0,
+      "minimax_wins": 6,
+      "minimax_losses": 0,
+      "minimax_draws": 0,
+      "archive_path": "models\\hall_of_fame\\champion_gen_10500.pt"
+    }
+  ]
+}

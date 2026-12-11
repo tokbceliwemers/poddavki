@@ -1,0 +1,23 @@
+# Build artifacts
+build/
+*.dll
+*.exe
+*.so
+*.a
+*.obj
+*.lib
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Intermediate Hall-of-Fame champions (the crowned best + latest are tracked via LFS)
+models/hall_of_fame/champion_*.pt
+models/hall_of_fame/ancestor_*.pt
+
+# Misc
+*.log
+.DS_Store
